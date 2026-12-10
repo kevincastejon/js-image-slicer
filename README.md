@@ -53,17 +53,17 @@ image-slicer folder=./imagesFolder extensions=.png.jpg tileWidth=50 tileHeight=5
 ```
 
 ## Optional parameters
-__ folder  : the path to the directory to scan for images. (Default : './')
+_ folder  : the path to the directory to scan for images. (Default : './')
 
-__ extensions    : an array of strings representing allowed images files extensions. (Default : ['.png','.jpg','.jpeg'])
+_ extensions    : an array of strings representing allowed images files extensions. (Default : ['.png','.jpg','.jpeg'])
 
-__ tileWidth     : the width of the slices. (Default : 8)
+_ tileWidth     : the width of the slices. (Default : 8)
 
-__ tileHeight    : the height of the slices. (Default : 8)
+_ tileHeight    : the height of the slices. (Default : 8)
 
-__ outputPath    : the path to the generated slices directory. (Default : './output')
+_ outputPath    : the path to the generated slices directory. (Default : './output')
 
-__ transparentColor : a color to be replaced by transparency. (Default : null)
+_ transparentColor : a color to be replaced by transparency. (Default : null)
 
 
 [Github sources](https://github.com/kevincastejon/js-image-slicer)
