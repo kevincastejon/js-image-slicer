@@ -53,7 +53,7 @@ image-slicer folder=./imagesFolder extensions=.png.jpg tileWidth=50 tileHeight=5
 ```
 
 ## Optional parameters
-__ imagesFolder  : the path to the directory to scan for images. (Default : './')
+__ folder  : the path to the directory to scan for images. (Default : './')
 
 __ extensions    : an array of strings representing allowed images files extensions. (Default : ['.png','.jpg','.jpeg'])
 
