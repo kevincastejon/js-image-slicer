@@ -63,7 +63,7 @@ image-slicer folder=./imagesFolder extensions=.png.jpg tileWidth=50 tileHeight=5
 
 - outputPath    : the path to the generated slices directory. (Default : './output')
 
-_ transparentColor : a color to be replaced by transparency. (Default : null)
+- transparentColor : a color to be replaced by transparency. (Default : null)
 
 
 [Github sources](https://github.com/kevincastejon/js-image-slicer)
