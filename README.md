@@ -53,15 +53,15 @@ image-slicer folder=./imagesFolder extensions=.png.jpg tileWidth=50 tileHeight=5
 ```
 
 ## Optional parameters
-_ folder  : the path to the directory to scan for images. (Default : './')
+- folder  : the path to the directory to scan for images. (Default : './')
 
-_ extensions    : an array of strings representing allowed images files extensions. (Default : ['.png','.jpg','.jpeg'])
+- extensions    : an array of strings representing allowed images files extensions. (Default : ['.png','.jpg','.jpeg'])
 
-_ tileWidth     : the width of the slices. (Default : 8)
+- tileWidth     : the width of the slices. (Default : 8)
 
-_ tileHeight    : the height of the slices. (Default : 8)
+- tileHeight    : the height of the slices. (Default : 8)
 
-_ outputPath    : the path to the generated slices directory. (Default : './output')
+- outputPath    : the path to the generated slices directory. (Default : './output')
 
 _ transparentColor : a color to be replaced by transparency. (Default : null)
 
